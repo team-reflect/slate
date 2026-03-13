@@ -1,6 +1,6 @@
 # Accessibility
 
-Slate is designed to be accessible for users with disabilities, including those using assistive technologies like screen readers and keyboard-only navigation. This guide covers best practices for building accessible editors with Slate, aligned with WCAG 2.2 (AA) standards.
+Slate can be made accessible for users with disabilities, including those using assistive technologies like screen readers and keyboard-only navigation. This guide covers best practices for building accessible editors with Slate, aligned with WCAG 2.2 (AA) standards.
 
 ## Overview
 
